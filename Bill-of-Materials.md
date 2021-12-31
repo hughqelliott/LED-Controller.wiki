@@ -4,6 +4,6 @@
 * 4 x M3 10mm screws - [McMaster-Carr](https://www.mcmaster.com/92000A120/)
 * 4 x M3 Heat-set inserts - [MacMaster-Carr](https://www.mcmaster.com/94180A331/)
 * USB cable with A type end to plug into standard battery pack
-* 2 x 2.54 male 2-pin JST connectors [Amazon.ca](https://www.amazon.ca/JST-XH-2-54mm-Balance-Connector-Silicone/dp/B07YKHV46N), [Amazon.com](https://www.amazon.com/JST-XH-Balance-Connector-Silicone-Woodland/dp/B07YKHV46N)
-* 1 x female 3-pin JST SMP connector [Amazon.ca](https://www.amazon.ca/BTF-LIGHTING-Connectors-WS2812B-WS2811-WS2812/dp/B01DC0KIT2), [Amazon.com](https://www.amazon.com/BTF-LIGHTING-Connectors-WS2812B-WS2811-WS2812/dp/B01DC0KIT2)
+* 2 x 2.54 male 2-pin JST-XH connectors [Amazon.ca](https://www.amazon.ca/JST-XH-2-54mm-Balance-Connector-Silicone/dp/B07YKHV46N), [Amazon.com](https://www.amazon.com/JST-XH-Balance-Connector-Silicone-Woodland/dp/B07YKHV46N)
+* 1 x female 3-pin JST-SM connector [Amazon.ca](https://www.amazon.ca/BTF-LIGHTING-Connectors-WS2812B-WS2811-WS2812/dp/B01DC0KIT2), [Amazon.com](https://www.amazon.com/BTF-LIGHTING-Connectors-WS2812B-WS2811-WS2812/dp/B01DC0KIT2)
 * tactile switch whatever temporary on-off switch you want. For the switch assembly in the STLs, a 12x12mm tactile switch, 5-10mm plunger
